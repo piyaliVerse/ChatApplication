@@ -1,0 +1,23 @@
+{
+  "name": "mern-realtime-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A real-time MERN chat application with Socket.io rooms and MongoDB chat history.",
+  "scripts": {
+    "dev": "concurrently \"npm:dev --workspace server\" \"npm:dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "install:all": "npm install --workspaces",
+    "lint": "npm run lint --workspace client"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
